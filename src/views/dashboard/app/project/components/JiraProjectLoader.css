@@ -1,0 +1,522 @@
+ .jira-loader-container {
+          background: white;
+          border-radius: 8px;
+          box-shadow: 0 4px 8px rgb(255, 250, 250);
+          padding: 48px;
+          text-align: center;
+          max-width: 400px;
+          width: 100%;
+          font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+            'Ubuntu', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+          color: #42526e;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          box-sizing: border-box;
+          margin: 0 15px;
+        }
+
+        .jira-loader-logo {
+          width: 32px;
+          height: 32px;
+          margin: 0 auto 20px;
+          background: linear-gradient(135deg, #0052cc 0%, #2684ff 100%);
+          border-radius: 6px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: white;
+          font-weight: bold;
+          font-size: 16px;
+        }
+
+        .jira-loader-spinner {
+          width: 40px;
+          height: 40px;
+          border: 3px solid #dfe1e6;
+          border-top: 3px solid #0052cc;
+          border-radius: 50%;
+          animation: jira-loader-spin 1s linear infinite;
+          margin: 0 auto 24px;
+        }
+
+        @keyframes jira-loader-spin {
+          0% {
+            transform: rotate(0deg);
+          }
+          100% {
+            transform: rotate(360deg);
+          }
+        }
+
+        .jira-loader-text {
+          font-size: 16px;
+          font-weight: 500;
+          color: #172b4d;
+          margin-bottom: 8px;
+        }
+
+        .jira-loader-subtext {
+          font-size: 14px;
+          color: #6b778c;
+          line-height: 1.4;
+        }
+
+        .jira-loader-messages {
+          height: 20px;
+          overflow: hidden;
+          position: relative;
+        }
+
+        .jira-loader-message {
+          animation: jira-loader-slideUp 4s infinite;
+          opacity: 0;
+          position: absolute;
+          width: 100%;
+        }
+
+        .jira-loader-message:nth-child(1) {
+          animation-delay: 0s;
+        }
+        .jira-loader-message:nth-child(2) {
+          animation-delay: 1.3s;
+        }
+        .jira-loader-message:nth-child(3) {
+          animation-delay: 2.6s;
+        }
+
+        @keyframes jira-loader-slideUp {
+          0%, 25% {
+            opacity: 1;
+            transform: translateY(0);
+          }
+          33.33%, 100% {
+            opacity: 0;
+            transform: translateY(-20px);
+          }
+        }
+
+        .jira-loader-dots {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin-top: 20px;
+        }
+
+        .jira-loader-dot {
+          width: 8px;
+          height: 8px;
+          border-radius: 50%;
+          background-color: #0052cc;
+          margin: 0 4px;
+          animation: jira-loader-pulse 1.5s ease-in-out infinite;
+        }
+
+        .jira-loader-dot:nth-child(1) {
+          animation-delay: 0s;
+        }
+        .jira-loader-dot:nth-child(2) {
+          animation-delay: 0.2s;
+        }
+        .jira-loader-dot:nth-child(3) {
+          animation-delay: 0.4s;
+        }
+
+        @keyframes jira-loader-pulse {
+          0%, 80%, 100% {
+            opacity: 0.3;
+            transform: scale(0.8);
+          }
+          40% {
+            opacity: 1;
+            transform: scale(1);
+          }
+        }
+
+        /* Bootstrap Compatible Responsive Design */
+        
+        /* Extra Large devices (1400px and up) */
+        @media (min-width: 1400px) {
+          .jira-loader-container {
+            max-width: 500px;
+            padding: 64px;
+          }
+          
+          .jira-loader-logo {
+            width: 40px;
+            height: 40px;
+            font-size: 20px;
+            margin-bottom: 24px;
+          }
+          
+          .jira-loader-spinner {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 32px;
+          }
+          
+          .jira-loader-text {
+            font-size: 18px;
+            margin-bottom: 12px;
+          }
+          
+          .jira-loader-subtext {
+            font-size: 16px;
+          }
+          
+          .jira-loader-messages {
+            height: 24px;
+          }
+          
+          .jira-loader-dot {
+            width: 10px;
+            height: 10px;
+            margin: 0 6px;
+          }
+        }
+
+        /* Large devices (1200px and up) */
+        @media (min-width: 1200px) and (max-width: 1399.98px) {
+          .jira-loader-container {
+            max-width: 450px;
+            padding: 56px;
+          }
+          
+          .jira-loader-logo {
+            width: 36px;
+            height: 36px;
+            font-size: 18px;
+          }
+          
+          .jira-loader-spinner {
+            width: 45px;
+            height: 45px;
+            margin-bottom: 28px;
+          }
+          
+          .jira-loader-text {
+            font-size: 17px;
+            margin-bottom: 10px;
+          }
+          
+          .jira-loader-subtext {
+            font-size: 15px;
+          }
+          
+          .jira-loader-dot {
+            width: 9px;
+            height: 9px;
+            margin: 0 5px;
+          }
+        }
+
+        /* Medium devices (992px and up) */
+        @media (min-width: 992px) and (max-width: 1199.98px) {
+          .jira-loader-container {
+            max-width: 400px;
+            padding: 48px;
+          }
+        }
+
+        /* Small devices (768px and up) */
+        @media (min-width: 768px) and (max-width: 991.98px) {
+          .jira-loader-container {
+            max-width: 380px;
+            padding: 40px;
+          }
+          
+          .jira-loader-logo {
+            width: 30px;
+            height: 30px;
+            font-size: 15px;
+            margin-bottom: 18px;
+          }
+          
+          .jira-loader-spinner {
+            width: 38px;
+            height: 38px;
+            margin-bottom: 22px;
+          }
+          
+          .jira-loader-text {
+            font-size: 15px;
+            margin-bottom: 8px;
+          }
+          
+          .jira-loader-subtext {
+            font-size: 13px;
+          }
+          
+          .jira-loader-messages {
+            height: 18px;
+          }
+          
+          .jira-loader-dots {
+            margin-top: 18px;
+          }
+          
+          .jira-loader-dot {
+            width: 7px;
+            height: 7px;
+            margin: 0 3px;
+          }
+        }
+
+        /* Extra small devices (576px and up) */
+        @media (min-width: 576px) and (max-width: 767.98px) {
+          .jira-loader-container {
+            max-width: 320px;
+            padding: 36px;
+            margin: 0 20px;
+          }
+          
+          .jira-loader-logo {
+            width: 28px;
+            height: 28px;
+            font-size: 14px;
+            margin-bottom: 16px;
+          }
+          
+          .jira-loader-spinner {
+            width: 36px;
+            height: 36px;
+            margin-bottom: 20px;
+          }
+          
+          .jira-loader-text {
+            font-size: 14px;
+            margin-bottom: 6px;
+          }
+          
+          .jira-loader-subtext {
+            font-size: 12px;
+          }
+          
+          .jira-loader-messages {
+            height: 16px;
+          }
+          
+          .jira-loader-dots {
+            margin-top: 16px;
+          }
+          
+          .jira-loader-dot {
+            width: 6px;
+            height: 6px;
+            margin: 0 3px;
+          }
+        }
+
+        /* Extra small devices (less than 576px) */
+        @media (max-width: 575.98px) {
+          .jira-loader-container {
+            max-width: 280px;
+            padding: 28px;
+            margin: 0 15px;
+          }
+          
+          .jira-loader-logo {
+            width: 24px;
+            height: 24px;
+            font-size: 12px;
+            margin-bottom: 14px;
+          }
+          
+          .jira-loader-spinner {
+            width: 32px;
+            height: 32px;
+            margin-bottom: 18px;
+            border-width: 2px;
+          }
+          
+          .jira-loader-text {
+            font-size: 13px;
+            margin-bottom: 6px;
+          }
+          
+          .jira-loader-subtext {
+            font-size: 11px;
+          }
+          
+          .jira-loader-messages {
+            height: 14px;
+          }
+          
+          .jira-loader-dots {
+            margin-top: 14px;
+          }
+          
+          .jira-loader-dot {
+            width: 5px;
+            height: 5px;
+            margin: 0 2px;
+          }
+        }
+
+        /* Very small devices (less than 400px) */
+        @media (max-width: 399.98px) {
+          .jira-loader-container {
+            max-width: 250px;
+            padding: 24px;
+            margin: 0 10px;
+          }
+          
+          .jira-loader-logo {
+            width: 20px;
+            height: 20px;
+            font-size: 10px;
+            margin-bottom: 12px;
+          }
+          
+          .jira-loader-spinner {
+            width: 28px;
+            height: 28px;
+            margin-bottom: 16px;
+          }
+          
+          .jira-loader-text {
+            font-size: 12px;
+            margin-bottom: 4px;
+          }
+          
+          .jira-loader-subtext {
+            font-size: 10px;
+          }
+          
+          .jira-loader-messages {
+            height: 12px;
+          }
+          
+          .jira-loader-dots {
+            margin-top: 12px;
+          }
+          
+          .jira-loader-dot {
+            width: 4px;
+            height: 4px;
+            margin: 0 2px;
+          }
+        }
+
+        /* Landscape orientation on mobile */
+        @media (max-height: 500px) and (orientation: landscape) {
+          .jira-loader-container {
+            padding: 20px;
+          }
+          
+          .jira-loader-logo {
+            margin-bottom: 8px;
+          }
+          
+          .jira-loader-spinner {
+            margin-bottom: 12px;
+          }
+          
+          .jira-loader-dots {
+            margin-top: 8px;
+          }
+        }
+
+        /* Accessibility - Reduced Motion */
+        @media (prefers-reduced-motion: reduce) {
+          .jira-loader-spinner {
+            animation: none;
+            border: 3px solid #dfe1e6;
+            border-left: 3px solid #0052cc;
+          }
+          
+          .jira-loader-message {
+            animation: none;
+            opacity: 1;
+            position: static;
+          }
+          
+          .jira-loader-message:nth-child(n+2) {
+            display: none;
+          }
+          
+          .jira-loader-dot {
+            animation: none;
+            opacity: 1;
+          }
+        }
+
+        /* High contrast mode */
+        @media (prefers-contrast: high) {
+          .jira-loader-container {
+            border: 2px solid #000;
+          }
+          
+          .jira-loader-text {
+            color: #000;
+          }
+          
+          .jira-loader-subtext {
+            color: #333;
+          }
+        }
+
+        /* Dark mode support */
+        @media (prefers-color-scheme: dark) {
+          .jira-loader-container {
+            background: #f3efefdc;
+            color: #e6e6e6;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+          }
+          
+          .jira-loader-text {
+            color: #312e2e;
+          }
+          
+          .jira-loader-subtext {
+            color: #242020;
+          }
+          
+          .jira-loader-spinner {
+            border-color: #333333;
+            border-top-color: #2684ff;
+          }
+        }
+        /* Glass shimmer effect */
+.glass-skeleton {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.skeleton-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #e0e0e0;
+}
+
+.skeleton-text {
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(224, 224, 224, 0.2) 25%,
+    rgba(255, 255, 255, 0.4) 50%,
+    rgba(224, 224, 224, 0.2) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}

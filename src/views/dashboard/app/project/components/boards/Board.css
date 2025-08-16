@@ -1,0 +1,34 @@
+.kanban-scroll-area {
+  max-height: calc(100vh - 300px); /* Adjust based on header height */
+  overflow-y: auto;
+  margin: 0;
+  padding-right: 8px;
+}
+
+.kanban-scroll-area::-webkit-scrollbar {
+  width: 6px;
+}
+.kanban-scroll-area::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+.kanban-scroll-wrapper {
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  padding-bottom: 1rem;
+}
+
+.kanban-scroll-area {
+  display: flex;
+  flex-wrap: nowrap !important; /* Override Bootstrap's flex-wrap: wrap */
+  gap: 1rem;
+  min-width: 100%;
+  overflow-x: auto; /* Add horizontal scroll when needed */
+}
+
+/* Ensure columns don't shrink */
+.column-container {
+  min-width: 270px;
+  flex: 0 0 auto;
+}

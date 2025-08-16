@@ -1,0 +1,9 @@
+.summaryCard{
+    background-color: #fff;
+    color: blue
+}
+
+.summaryCard:hover{
+    background-color: blue;
+    color: white
+}

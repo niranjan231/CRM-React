@@ -1,0 +1,151 @@
+.cursor-pointer{
+    cursor: pointer;
+}
+/* styles.css or similar */
+/* Base: No shift on mobile */
+/* Default: No shift on very small devices (below 425px) */
+/* Default: no shift for screens smaller than 425px */
+/* 🌱 Default: No shift or custom width for very small screens */
+.orbit-custom-shift {
+  margin-top: 0;
+  margin-right: 0;
+  width: 100%; /* or auto – whatever makes sense by default */
+}
+html, body {
+  overflow-x: hidden;
+  overflow-y: hidden; /* Prevent scroll on body */
+   height: 100%;
+  margin: 0;
+  padding: 0; 
+}
+ 
+.form-wrapper {
+  height: 100vh; /* full screen height */
+   overflow: hidden; /* prevent outer scroll */
+   display: flex;
+  flex-direction: column;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+} 
+ .form-css {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+} 
+
+
+/*added a new class  to make all forms scrollable*/
+
+/* 
+/* Base styles for orbit section */
+.orbit-custom-shift {
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+}
+
+/* 📱 Mobile (up to 424px) */
+@media (max-width: 424px) {
+  .orbit-custom-shift {
+    margin-top: -2rem;
+    margin-right: 0;
+    margin-left: -1rem;
+    width: 100%;
+    max-width: 300px;
+    transform: scale(0.8);
+    transform-origin: left center;
+  }
+}
+
+/* 📱 Large Mobile/Small Tablet (425px to 767px) */
+@media (min-width: 425px) and (max-width: 767px) {
+  .orbit-custom-shift {
+    margin-top: -4rem;
+    margin-right: -1rem;
+     max-height: 200px;
+    width: 100%;
+    max-width: 300px;
+    transform: scale(0.9);
+    transform-origin: left center;
+  }
+}
+
+/* 💻 Tablet (768px to 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .orbit-custom-shift {
+    margin-top: -10rem;
+   
+   
+    width: 100%;
+    max-width: 350px;
+    max-height:300px;
+    transform: scale(1);
+     max-height: 300px;
+     height: 100%;
+  }
+}
+
+/* 🖥️ Desktop (1024px to 1439px) */
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .orbit-custom-shift {
+   
+   
+    
+    width: 30rem;
+    transform: scale(1);
+   
+  }
+}
+
+/* 🖥️ Large Desktop (1440px and up) */
+@media (min-width: 1440px) {
+  .orbit-custom-shift {
+   margin-bottom: 4rem;
+   
+   
+    width: 35rem;
+    transform: scale(1.1);
+  }
+}
+
+/* Additional fixes for better visibility */
+.orbit-custom-shift img,
+.orbit-custom-shift svg,
+.orbit-custom-shift canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Ensure parent container doesn't clip the orbit */
+.orbit-custom-shift::before {
+  content: '';
+  position: absolute;
+  top: -50px;
+  left: -50px;
+  right: -50px;
+  bottom: -50px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* For containers that might be clipping */
+.orbit-container,
+.orbit-wrapper {
+  overflow: visible !important;
+  position: relative;
+}
+
+/* Responsive text adjustments if there are labels */
+@media (max-width: 767px) {
+  .orbit-custom-shift .orbit-label,
+  .orbit-custom-shift .orbit-text {
+    font-size: 0.8rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .orbit-custom-shift .orbit-label,
+  .orbit-custom-shift .orbit-text {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,9 @@
+.orgUpdateInput{
+    /* padding: auto 1rem; */
+    border: none;
+    border-bottom: 1px solid rgb(110, 110, 201);
+    margin-right: 0.2rem;
+    width: 70px;
+    max-width: 100px;
+    margin-top: 0.5rem;
+}

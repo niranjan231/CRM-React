@@ -1,0 +1,79 @@
+
+/* Add this CSS to CardHeader.css */
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.glass-heading {
+  font-size: 3rem;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+.gradient-3d-text {
+  background: linear-gradient(135deg, #00ff94, #00d4ff, #0066ff, #6a5acd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(4px 4px 8px rgba(102, 90, 205, 0.3));
+  text-shadow: none;
+  position: relative;
+}
+
+.gradient-3d-text::before {
+  content: attr(data-text);
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  z-index: -1;
+  background: linear-gradient(135deg, #00ff94, #00d4ff, #0066ff, #6a5acd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: blur(1px) brightness(0.8);
+  opacity: 0.7;
+}
+
+/* Alternative simpler version */
+
+.gradient-3d-text-simple {
+  background: linear-gradient(45deg, #00ff94, #00d4ff, #0066ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 
+    2px 2px 4px rgba(0, 100, 255, 0.3),
+    4px 4px 8px rgba(0, 212, 255, 0.2),
+    6px 6px 12px rgba(0, 255, 148, 0.1);
+}
+
+
+/* Add this CSS to CardHeader.css */
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.glass-heading {
+  font-size: 3rem;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: 1px;
+}
+
+/* Dark theme variant */
+.glass-card.dark {
+  background: rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}

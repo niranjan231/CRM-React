@@ -1,0 +1,15 @@
+@media (max-width: 576px) {
+  .task-card-scroll {
+    max-height: 250px; /* adjust as needed */
+    overflow-y: auto;
+  }
+
+  .task-card-scroll::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .task-card-scroll::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 4px;
+  }
+}

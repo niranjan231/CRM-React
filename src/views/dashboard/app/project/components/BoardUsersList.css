@@ -1,0 +1,11 @@
+.board-users-scroll-wrapper {
+  height: 100vh;
+  overflow-y: auto;
+  padding: 1rem;
+  -webkit-overflow-scrolling: touch; /* smooth scroll on iOS */
+}
+
+.table-scroll-container {
+  max-height: 60vh; /* or whatever you want */
+  overflow-y: auto;
+}

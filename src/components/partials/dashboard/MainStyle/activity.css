@@ -1,0 +1,98 @@
+/* ::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+} */
+
+/* Track */
+/* ::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px rgba(228, 227, 227, 0);
+  border-radius: 10px;
+} */
+
+/* Handle */
+/* ::-webkit-scrollbar-thumb {
+  /* background: rgb(174, 174, 174); */
+  /* background: rgba(197, 197, 197, 0.886); */
+  /* background-color: rgb(203, 203, 203); */
+  /* border-radius: 10px;
+  cursor: pointer;
+} */ 
+
+/* Handle on hover */
+/* ::-webkit-scrollbar-thumb:hover {
+  background: rgb(116, 116, 116);
+} */
+/* Your existing scrollbar styles - these will apply globally */
+::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px rgba(228, 227, 227, 0);
+  border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 197, 197, 0.886);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(116, 116, 116);
+}
+
+/* Optional: Add smooth scrolling behavior for better UX */
+* {
+  scroll-behavior: smooth;
+
+
+
+}
+
+/* Activity container responsive heights */
+.activity-scroll-container {
+  height: 400px;
+  overflow-y: auto;
+  padding-right: 5px;
+  padding-bottom: 30px; /* Increased bottom padding */
+}
+
+/* Media queries for different screen sizes */
+@media (min-width: 1440px) and (max-width: 1919px) {
+  .activity-scroll-container {
+    /* height: 650px;  */
+    /* Significantly increased height for 1440px range */
+    padding-bottom: 70px; /* Extra bottom padding */
+  }
+}
+
+@media (min-width: 1920px) {
+  .activity-scroll-container {
+    height: 600px; /* Height for 4K and above */
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .activity-scroll-container {
+    height: 450px; /* Height for medium-large screens */
+  }
+}
+
+@media (min-width: 970px) and (max-width: 1199px) {
+  .activity-scroll-container {
+    height: 350px; /* Height for medium screens */
+  }
+}
+
+@media (max-width: 969px) {
+  .activity-scroll-container {
+    display: none; /* Hidden on smaller screens as per your requirement */
+  }
+} 
+/*changed css with a combination of media width and webkt to ensure smoth scroll in recent activity*/
+
